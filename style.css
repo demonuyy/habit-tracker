@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #a4e693;
+}
+
+h1{
+    color: #000000;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+ul{
+    list-style: none; 
+    padding: 0;
+}
+
+button{
+    background-color: #66ae4c;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="text"]{
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+.completado{
+    text-decoration: line-through;
+    color: #888;
+}
